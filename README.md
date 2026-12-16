@@ -217,6 +217,7 @@ This project was developed as a practical data analytics and business intelligen
 
 **Repository:** [US Airlines Performance Dashboard](https://github.com/Muhammad-Jan/US-Airlines-Performance-Dashboard)
 
+**LinkedIn:** [Muhammad Jan](https://www.linkedin.com/in/muhammad-jan-a98134341/)
 ---
 
 ## ⭐ Support
