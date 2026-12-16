@@ -1,0 +1,301 @@
+﻿Year,Month,Month_Number,Month_Start_Date,Airline,Route,Origin_City,Destination_City,Route_Type,Aircraft_Type,Cabin_Class,Service_Category,Flights_Operated,Passenger_Capacity,Total_Passengers,Load_Factor_Pct,Avg_Customer_Rating,CO2_Per_Passenger_kg,Fuel_Efficiency_Passenger_Miles_Per_Gallon,Avg_Flight_Duration_Minutes,Revenue_USD,Operating_Cost_USD,Estimated_Profit_USD
+2025,Jan,1,2025-01-01,Alaska Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,First,Basic,32,5568,4550,81.72,4.21,70.67,91.45,120.2,604810.09,544901.64,59908.45
+2025,Jan,1,2025-01-01,Alaska Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,Business,Premium,31,5270,4180,79.32,4.13,72.79,93.62,145.9,675532.05,583983.23,91548.82
+2025,Jan,1,2025-01-01,Alaska Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,Business,Standard,26,4420,3456,78.19,4.27,72.56,95.15,111.7,482568.94,430518.68,52050.26
+2025,Jan,1,2025-01-01,Alaska Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,Economy,Standard,32,5312,4114,77.45,4.28,73.24,88.05,362.0,1357844.13,1214953.6,142890.53
+2025,Jan,1,2025-01-01,Alaska Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,Economy,Flexible,31,5146,3975,77.24,4.17,72.07,88.85,139.5,544565.27,476123.49,68441.79
+2025,Jan,1,2025-01-01,American Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,First,Basic,41,7626,5578,73.14,4.13,86.51,75.8,117.1,759093.03,664939.97,94153.06
+2025,Jan,1,2025-01-01,American Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,Business,Premium,39,7098,5443,76.68,3.93,84.91,77.19,135.1,911352.89,812134.91,99217.99
+2025,Jan,1,2025-01-01,American Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,Business,Standard,35,6370,4820,75.67,4.01,86.0,79.47,132.3,634203.19,561089.55,73113.64
+2025,Jan,1,2025-01-01,American Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,Economy,Standard,44,7832,6032,77.02,4.2,90.58,75.66,361.1,1998326.04,1778464.72,219861.31
+2025,Jan,1,2025-01-01,American Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,Economy,Flexible,39,6942,5229,75.32,4.08,84.65,76.59,130.8,714793.27,627491.13,87302.13
+2025,Jan,1,2025-01-01,Delta Air Lines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A321,First,Flexible,39,7371,5573,75.61,4.18,79.9,82.69,126.5,802128.82,726256.08,75872.74
+2025,Jan,1,2025-01-01,Delta Air Lines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737 MAX,Business,Basic,33,6105,4516,73.97,4.02,79.06,83.27,152.4,738721.55,644390.66,94330.89
+2025,Jan,1,2025-01-01,Delta Air Lines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A320,Business,Premium,41,7585,5727,75.5,4.16,80.71,81.79,123.6,797126.93,658081.87,139045.06
+2025,Jan,1,2025-01-01,Delta Air Lines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A320,Economy,Premium,38,6878,5660,82.29,4.5,80.68,83.09,365.0,2131200.27,1887179.62,244020.65
+2025,Jan,1,2025-01-01,Delta Air Lines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737,Economy,Standard,37,6697,5234,78.15,4.16,81.27,81.63,125.7,804958.49,723184.39,81774.1
+2025,Jan,1,2025-01-01,Southwest Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A320,First,Premium,45,8235,6779,82.32,4.1,71.9,88.0,109.3,939200.24,852822.28,86377.96
+2025,Jan,1,2025-01-01,Southwest Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737,Business,Standard,43,7697,5933,77.08,4.37,75.23,86.14,153.6,956117.39,849312.41,106804.99
+2025,Jan,1,2025-01-01,Southwest Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A321,Business,Flexible,43,7697,5763,74.87,4.21,76.62,83.82,120.0,820854.11,735505.58,85348.53
+2025,Jan,1,2025-01-01,Southwest Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A321,Economy,Flexible,49,8575,6968,81.26,4.14,73.38,84.23,349.0,2429177.23,2117198.08,311979.15
+2025,Jan,1,2025-01-01,Southwest Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737 MAX,Economy,Basic,42,7350,6195,84.29,4.06,72.24,90.9,126.1,933618.83,811291.43,122327.4
+2025,Jan,1,2025-01-01,United Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737,First,Standard,40,7680,5622,73.2,4.11,89.21,75.56,125.6,784859.53,706240.94,78618.59
+2025,Jan,1,2025-01-01,United Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A321,Business,Flexible,38,7144,5527,77.37,4.02,89.78,78.17,129.6,921959.06,822764.13,99194.94
+2025,Jan,1,2025-01-01,United Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737 MAX,Business,Basic,34,6392,5088,79.6,4.25,90.35,75.8,129.6,647148.58,590293.79,56854.8
+2025,Jan,1,2025-01-01,United Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737 MAX,Economy,Basic,39,7176,5623,78.36,4.01,90.0,70.61,372.9,2068890.99,1847314.76,221576.22
+2025,Jan,1,2025-01-01,United Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A320,Economy,Premium,35,6440,5573,86.54,3.96,91.34,81.39,121.0,821348.4,736381.28,84967.13
+2025,Feb,2,2025-02-01,Alaska Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,Economy,Flexible,30,5220,3781,72.43,4.02,74.38,90.49,113.2,517321.94,448163.53,69158.41
+2025,Feb,2,2025-02-01,Alaska Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,First,Basic,30,5100,3807,74.65,4.23,70.03,91.14,129.2,569042.55,514634.15,54408.41
+2025,Feb,2,2025-02-01,Alaska Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,First,Premium,30,5100,3964,77.73,4.35,70.41,86.44,124.0,503941.6,464155.73,39785.87
+2025,Feb,2,2025-02-01,Alaska Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,Business,Premium,31,5146,3655,71.03,4.15,73.02,90.05,364.5,1338542.81,1149446.05,189096.76
+2025,Feb,2,2025-02-01,Alaska Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,Business,Standard,29,4814,3724,77.36,4.0,70.57,92.03,130.8,532718.76,472051.39,60667.37
+2025,Feb,2,2025-02-01,American Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,Economy,Flexible,39,7254,5832,80.4,4.26,83.55,82.6,122.3,813395.57,736830.87,76564.7
+2025,Feb,2,2025-02-01,American Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,First,Basic,33,6006,4447,74.04,4.29,85.8,73.2,133.2,662052.11,604365.22,57686.88
+2025,Feb,2,2025-02-01,American Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,First,Premium,41,7462,5965,79.94,4.31,87.21,78.05,118.6,837010.44,753376.34,83634.1
+2025,Feb,2,2025-02-01,American Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,Business,Premium,44,7832,5898,75.31,4.04,85.97,73.59,344.5,2016433.18,1770213.27,246219.91
+2025,Feb,2,2025-02-01,American Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,Business,Standard,40,7120,5597,78.61,4.19,84.35,80.99,128.7,836795.57,759628.21,77167.36
+2025,Feb,2,2025-02-01,Delta Air Lines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A321,Economy,Standard,35,6615,4843,73.21,4.29,80.3,82.69,115.0,674260.52,578852.81,95407.71
+2025,Feb,2,2025-02-01,Delta Air Lines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737 MAX,First,Flexible,38,7030,5657,80.47,4.29,77.89,84.08,141.8,938098.19,804662.29,133435.89
+2025,Feb,2,2025-02-01,Delta Air Lines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A320,First,Basic,39,7215,5368,74.4,4.29,78.87,85.19,123.0,779937.16,661772.8,118164.36
+2025,Feb,2,2025-02-01,Delta Air Lines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A320,Business,Basic,40,7240,5986,82.68,3.97,79.45,78.65,361.5,2198756.26,1910411.88,288344.38
+2025,Feb,2,2025-02-01,Delta Air Lines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737,Business,Premium,37,6697,5097,76.11,4.3,80.13,82.35,138.7,777645.8,675658.15,101987.65
+2025,Feb,2,2025-02-01,Southwest Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A320,Economy,Basic,44,8052,6126,76.08,4.24,74.36,89.35,115.6,864930.87,774325.43,90605.44
+2025,Feb,2,2025-02-01,Southwest Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737,First,Premium,42,7518,6116,81.35,4.14,76.47,83.4,131.9,951287.55,833065.72,118221.83
+2025,Feb,2,2025-02-01,Southwest Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A321,First,Standard,42,7518,5581,74.24,4.2,73.9,82.96,119.0,772580.87,666450.95,106129.92
+2025,Feb,2,2025-02-01,Southwest Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A321,Business,Standard,46,8050,6090,75.65,4.13,75.69,86.87,353.4,2227315.85,1927888.86,299426.99
+2025,Feb,2,2025-02-01,Southwest Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737 MAX,Business,Flexible,42,7350,5373,73.1,4.27,74.33,91.31,118.1,767348.23,674727.42,92620.81
+2025,Feb,2,2025-02-01,United Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737,Economy,Premium,34,6528,4757,72.87,3.82,85.72,81.11,105.1,627418.07,569359.09,58058.98
+2025,Feb,2,2025-02-01,United Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A321,First,Standard,32,6016,4943,82.16,4.16,88.72,74.16,142.9,782005.78,709472.25,72533.52
+2025,Feb,2,2025-02-01,United Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737 MAX,First,Flexible,34,6392,4861,76.05,3.95,88.33,74.56,119.3,697886.29,638647.72,59238.56
+2025,Feb,2,2025-02-01,United Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737 MAX,Business,Flexible,38,6992,5474,78.29,4.02,90.79,76.53,366.0,1954820.12,1741871.29,212948.83
+2025,Feb,2,2025-02-01,United Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A320,Business,Basic,33,6072,4351,71.66,4.1,85.31,74.22,120.8,627218.22,567980.99,59237.23
+2025,Mar,3,2025-03-01,Alaska Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,Business,Standard,35,6090,4724,77.57,4.3,69.3,86.79,121.7,603674.65,514365.42,89309.23
+2025,Mar,3,2025-03-01,Alaska Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,Economy,Flexible,30,5100,3915,76.76,3.97,72.31,91.22,134.9,643610.15,565235.03,78375.12
+2025,Mar,3,2025-03-01,Alaska Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,Economy,Basic,31,5270,3902,74.04,4.29,69.14,93.44,122.4,521116.15,465941.07,55175.07
+2025,Mar,3,2025-03-01,Alaska Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,First,Basic,35,5810,4613,79.4,4.01,70.75,85.78,363.8,1632145.73,1381920.39,250225.35
+2025,Mar,3,2025-03-01,Alaska Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,First,Premium,27,4482,3729,83.2,4.04,71.15,90.07,129.0,568182.4,496669.08,71513.32
+2025,Mar,3,2025-03-01,American Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,Business,Standard,45,8370,7643,91.31,4.22,88.16,81.31,120.6,1076569.02,985863.96,90705.06
+2025,Mar,3,2025-03-01,American Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,Economy,Flexible,42,7644,6609,86.46,4.11,86.5,78.11,132.5,1112369.4,980207.3,132162.1
+2025,Mar,3,2025-03-01,American Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,Economy,Basic,38,6916,5711,82.58,4.11,88.39,73.66,115.0,726210.46,646567.68,79642.78
+2025,Mar,3,2025-03-01,American Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,First,Basic,43,7654,6042,78.94,4.0,84.12,80.76,361.2,2040521.9,1732258.66,308263.24
+2025,Mar,3,2025-03-01,American Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,First,Premium,41,7298,5710,78.24,4.28,84.43,80.0,123.5,859168.16,744940.49,114227.68
+2025,Mar,3,2025-03-01,Delta Air Lines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A321,Business,Premium,39,7371,6189,83.96,4.41,82.46,85.62,108.1,832820.81,721408.19,111412.62
+2025,Mar,3,2025-03-01,Delta Air Lines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737 MAX,Economy,Standard,40,7400,5652,76.38,4.35,84.83,83.76,142.4,914569.61,811813.17,102756.44
+2025,Mar,3,2025-03-01,Delta Air Lines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A320,Economy,Flexible,40,7400,5553,75.04,4.09,78.06,83.34,131.7,758105.44,648554.89,109550.56
+2025,Mar,3,2025-03-01,Delta Air Lines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A320,First,Flexible,42,7602,5629,74.05,4.48,83.17,81.34,373.1,2003248.55,1653205.05,350043.5
+2025,Mar,3,2025-03-01,Delta Air Lines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737,First,Basic,40,7240,5493,75.87,4.35,81.87,85.22,113.9,829989.01,740141.26,89847.75
+2025,Mar,3,2025-03-01,Southwest Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A320,Business,Flexible,47,8601,7656,89.01,4.24,72.01,88.17,124.0,1063209.25,972787.38,90421.87
+2025,Mar,3,2025-03-01,Southwest Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737,Economy,Basic,46,8234,5899,71.64,4.2,73.51,87.82,129.5,979223.15,870175.83,109047.32
+2025,Mar,3,2025-03-01,Southwest Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A321,Economy,Premium,45,8055,5843,72.54,3.93,70.18,90.24,122.7,799229.41,691667.15,107562.26
+2025,Mar,3,2025-03-01,Southwest Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A321,First,Premium,50,8750,6897,78.82,4.14,78.77,88.83,367.9,2510080.43,2260825.51,249254.92
+2025,Mar,3,2025-03-01,Southwest Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737 MAX,First,Standard,48,8400,6503,77.42,3.89,75.6,87.75,124.2,964153.6,854233.82,109919.78
+2025,Mar,3,2025-03-01,United Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737,Business,Basic,43,8256,6718,81.37,3.96,92.62,79.4,113.7,903054.41,821938.81,81115.6
+2025,Mar,3,2025-03-01,United Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A321,Economy,Premium,39,7332,5612,76.54,4.14,81.57,79.66,128.5,850051.02,761019.19,89031.83
+2025,Mar,3,2025-03-01,United Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737 MAX,Economy,Standard,40,7520,6167,82.01,4.18,84.4,68.78,125.7,792194.83,716392.19,75802.64
+2025,Mar,3,2025-03-01,United Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737 MAX,First,Standard,42,7728,6207,80.32,4.04,92.4,72.33,375.4,2096486.25,1918987.2,177499.04
+2025,Mar,3,2025-03-01,United Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A320,First,Flexible,38,6992,5061,72.38,4.07,89.57,70.38,127.5,712052.77,633363.84,78688.92
+2025,Apr,4,2025-04-01,Alaska Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,First,Premium,35,6090,4976,81.71,4.05,75.07,89.17,117.3,648893.74,569513.28,79380.46
+2025,Apr,4,2025-04-01,Alaska Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,Business,Standard,33,5610,4341,77.38,4.12,69.64,88.93,146.8,725622.04,643146.61,82475.44
+2025,Apr,4,2025-04-01,Alaska Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,Business,Flexible,31,5270,4267,80.97,4.3,70.66,88.04,129.4,587612.12,532354.16,55257.96
+2025,Apr,4,2025-04-01,Alaska Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,Economy,Flexible,36,5976,4612,77.18,4.37,70.89,86.74,353.9,1718303.81,1530271.04,188032.77
+2025,Apr,4,2025-04-01,Alaska Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,Economy,Basic,32,5312,4062,76.47,4.0,70.16,91.83,126.0,560702.65,490197.19,70505.45
+2025,Apr,4,2025-04-01,American Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,First,Premium,41,7626,5988,78.52,4.01,85.58,76.85,103.5,812377.89,721853.42,90524.47
+2025,Apr,4,2025-04-01,American Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,Business,Standard,40,7280,5477,75.23,4.21,84.07,82.37,150.5,871367.21,758035.56,113331.64
+2025,Apr,4,2025-04-01,American Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,Business,Flexible,44,8008,6667,83.25,4.17,84.98,73.64,109.6,919361.36,813966.83,105394.53
+2025,Apr,4,2025-04-01,American Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,Economy,Flexible,48,8544,6696,78.37,4.05,85.91,79.2,364.8,2334580.36,2116157.2,218423.16
+2025,Apr,4,2025-04-01,American Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,Economy,Basic,40,7120,5448,76.52,4.15,85.76,81.15,121.2,823506.45,722969.02,100537.43
+2025,Apr,4,2025-04-01,Delta Air Lines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A321,First,Basic,42,7938,6326,79.69,4.14,78.89,82.76,121.7,949406.67,840156.02,109250.65
+2025,Apr,4,2025-04-01,Delta Air Lines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737 MAX,Business,Premium,39,7215,6005,83.23,4.34,79.07,85.7,149.7,971458.44,851000.97,120457.47
+2025,Apr,4,2025-04-01,Delta Air Lines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A320,Business,Standard,39,7215,4762,66.0,4.13,82.32,84.47,128.4,693211.66,615830.31,77381.35
+2025,Apr,4,2025-04-01,Delta Air Lines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A320,Economy,Standard,47,8507,6500,76.41,4.48,80.38,79.36,372.5,2466174.06,2198775.9,267398.16
+2025,Apr,4,2025-04-01,Delta Air Lines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737,Economy,Flexible,39,7059,5765,81.67,4.3,81.53,85.21,133.9,927107.35,787003.09,140104.26
+2025,Apr,4,2025-04-01,Southwest Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A320,First,Standard,49,8967,7103,79.21,4.36,76.28,91.06,121.4,956525.63,846958.28,109567.35
+2025,Apr,4,2025-04-01,Southwest Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737,Business,Flexible,48,8592,6639,77.27,4.35,71.39,89.06,142.1,1050889.85,934043.69,116846.16
+2025,Apr,4,2025-04-01,Southwest Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A321,Business,Basic,46,8234,6460,78.46,4.1,72.11,90.47,113.3,856700.25,789676.08,67024.18
+2025,Apr,4,2025-04-01,Southwest Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A321,Economy,Basic,53,9275,7335,79.08,4.18,75.02,87.1,368.5,2481810.88,2163140.44,318670.45
+2025,Apr,4,2025-04-01,Southwest Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737 MAX,Economy,Premium,47,8225,6286,76.43,4.27,74.16,90.31,131.1,878383.58,783062.79,95320.78
+2025,Apr,4,2025-04-01,United Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737,First,Flexible,40,7680,5675,73.89,3.84,90.84,70.98,132.3,787046.41,699642.76,87403.65
+2025,Apr,4,2025-04-01,United Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A321,Business,Basic,39,7332,5922,80.77,3.89,90.27,74.09,129.8,886085.54,803593.75,82491.79
+2025,Apr,4,2025-04-01,United Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737 MAX,Business,Premium,42,7896,6014,76.17,3.89,90.33,75.49,125.3,759981.33,675076.54,84904.79
+2025,Apr,4,2025-04-01,United Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737 MAX,Economy,Premium,43,7912,5726,72.37,4.1,87.83,77.35,360.8,1900690.17,1715291.15,185399.02
+2025,Apr,4,2025-04-01,United Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A320,Economy,Standard,42,7728,5953,77.03,4.27,87.94,74.31,117.9,860011.2,765986.66,94024.55
+2025,May,5,2025-05-01,Alaska Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,Economy,Basic,35,6090,4729,77.65,4.22,69.46,93.67,112.4,594314.05,536342.13,57971.92
+2025,May,5,2025-05-01,Alaska Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,First,Premium,36,6120,4746,77.55,4.18,67.43,93.12,132.0,798157.05,722134.61,76022.43
+2025,May,5,2025-05-01,Alaska Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,First,Standard,35,5950,4486,75.39,4.1,72.82,92.7,129.0,640566.59,578811.08,61755.51
+2025,May,5,2025-05-01,Alaska Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,Business,Standard,33,5478,4428,80.83,4.08,73.76,95.58,356.3,1553645.8,1351277.97,202367.82
+2025,May,5,2025-05-01,Alaska Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,Business,Flexible,34,5644,4419,78.3,4.13,72.81,96.77,123.5,614685.95,522443.41,92242.54
+2025,May,5,2025-05-01,American Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,Economy,Basic,45,8370,6866,82.03,4.13,83.29,76.3,120.8,935311.86,796883.23,138428.63
+2025,May,5,2025-05-01,American Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,First,Premium,42,7644,5828,76.24,4.12,84.73,73.56,141.1,940270.31,832464.51,107805.8
+2025,May,5,2025-05-01,American Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,First,Standard,42,7644,6321,82.69,4.17,84.02,83.1,120.0,854934.22,762550.45,92383.77
+2025,May,5,2025-05-01,American Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,Business,Standard,49,8722,6499,74.51,4.21,84.54,76.99,349.1,2297371.58,2047106.28,250265.3
+2025,May,5,2025-05-01,American Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,Business,Flexible,44,7832,6091,77.77,4.13,87.04,75.9,139.5,852459.38,744462.48,107996.9
+2025,May,5,2025-05-01,Delta Air Lines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A321,Economy,Flexible,44,8316,6842,82.28,4.15,81.02,85.23,113.8,919839.66,826067.55,93772.11
+2025,May,5,2025-05-01,Delta Air Lines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737 MAX,First,Basic,44,8140,6104,74.99,4.38,82.82,84.46,153.8,1001105.07,888031.19,113073.88
+2025,May,5,2025-05-01,Delta Air Lines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A320,First,Premium,45,8325,6407,76.96,4.35,82.11,85.9,122.7,948436.52,806025.58,142410.95
+2025,May,5,2025-05-01,Delta Air Lines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A320,Business,Premium,43,7783,6241,80.19,4.2,80.16,79.58,356.7,2247287.21,2051884.85,195402.36
+2025,May,5,2025-05-01,Delta Air Lines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737,Business,Standard,41,7421,5373,72.4,4.32,80.19,84.17,115.9,871156.56,749160.22,121996.34
+2025,May,5,2025-05-01,Southwest Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A320,Economy,Premium,53,9699,7299,75.26,4.08,75.93,88.45,113.2,938760.34,822951.41,115808.93
+2025,May,5,2025-05-01,Southwest Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737,First,Standard,54,9666,7406,76.62,4.09,74.87,86.22,142.8,1210971.58,1060371.9,150599.69
+2025,May,5,2025-05-01,Southwest Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A321,First,Flexible,50,8950,6691,74.76,4.15,73.84,88.77,114.6,954198.29,820538.68,133659.6
+2025,May,5,2025-05-01,Southwest Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A321,Business,Flexible,58,10150,7947,78.3,4.22,78.97,88.08,381.0,2719236.51,2309706.57,409529.94
+2025,May,5,2025-05-01,Southwest Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737 MAX,Business,Basic,49,8575,7259,84.65,4.16,72.96,89.3,122.7,1017013.12,926412.29,90600.83
+2025,May,5,2025-05-01,United Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737,Economy,Standard,44,8448,6860,81.2,4.15,88.28,76.76,115.6,867548.89,785478.89,82070.0
+2025,May,5,2025-05-01,United Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A321,First,Flexible,41,7708,5683,73.73,4.16,86.75,71.55,137.7,913613.63,837866.82,75746.82
+2025,May,5,2025-05-01,United Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737 MAX,First,Basic,40,7520,5200,69.15,3.95,88.53,72.01,120.4,657216.07,604569.06,52647.01
+2025,May,5,2025-05-01,United Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737 MAX,Business,Basic,44,8096,5646,69.74,3.82,90.9,76.72,365.8,2055667.4,1855106.59,200560.81
+2025,May,5,2025-05-01,United Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A320,Business,Premium,40,7360,5524,75.05,3.94,90.45,79.63,129.1,838247.01,764154.66,74092.35
+2025,Jun,6,2025-06-01,Alaska Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,Business,Flexible,35,6090,4737,77.78,3.87,73.38,84.22,115.5,632244.29,553042.83,79201.46
+2025,Jun,6,2025-06-01,Alaska Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,Economy,Basic,38,6460,4881,75.56,4.25,71.86,94.23,156.0,785445.84,705508.32,79937.52
+2025,Jun,6,2025-06-01,Alaska Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,Economy,Premium,38,6460,5294,81.95,4.33,71.74,88.57,103.0,754160.19,657758.18,96402.01
+2025,Jun,6,2025-06-01,Alaska Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,First,Premium,42,6972,5955,85.41,4.38,72.24,85.53,362.6,2104072.09,1862563.97,241508.12
+2025,Jun,6,2025-06-01,Alaska Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,First,Standard,38,6308,5006,79.36,4.06,71.72,96.04,129.2,694600.16,610369.19,84230.97
+2025,Jun,6,2025-06-01,American Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,Business,Flexible,54,10044,8369,83.32,4.24,85.7,79.78,123.3,1088950.45,986931.32,102019.13
+2025,Jun,6,2025-06-01,American Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,Economy,Basic,45,8190,6611,80.72,4.1,84.98,75.56,138.2,1068602.76,945702.55,122900.21
+2025,Jun,6,2025-06-01,American Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,Economy,Premium,51,9282,7625,82.15,4.15,83.42,77.63,129.6,990429.58,870784.84,119644.74
+2025,Jun,6,2025-06-01,American Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,First,Premium,54,9612,7211,75.02,3.9,88.93,74.75,353.4,2547745.2,2320615.35,227129.85
+2025,Jun,6,2025-06-01,American Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,First,Standard,43,7654,6219,81.25,4.21,84.19,78.33,110.2,939144.44,810605.83,128538.6
+2025,Jun,6,2025-06-01,Delta Air Lines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A321,Business,Standard,52,9828,7293,74.21,4.16,82.56,78.19,121.3,1034127.76,923925.35,110202.41
+2025,Jun,6,2025-06-01,Delta Air Lines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737 MAX,Economy,Flexible,44,8140,6443,79.15,4.39,77.88,76.24,141.9,1107495.04,908606.33,198888.71
+2025,Jun,6,2025-06-01,Delta Air Lines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A320,Economy,Basic,50,9250,7056,76.28,4.33,78.85,80.94,114.3,1060383.57,910965.77,149417.8
+2025,Jun,6,2025-06-01,Delta Air Lines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A320,First,Basic,51,9231,7377,79.92,4.27,81.75,82.18,357.7,2834028.3,2487104.82,346923.48
+2025,Jun,6,2025-06-01,Delta Air Lines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737,First,Premium,44,7964,6570,82.5,4.28,78.71,86.02,115.0,961286.6,825727.31,135559.29
+2025,Jun,6,2025-06-01,Southwest Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A320,Business,Basic,57,10431,8121,77.85,4.02,72.04,90.06,117.3,1089695.58,956379.73,133315.85
+2025,Jun,6,2025-06-01,Southwest Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737,Economy,Premium,52,9308,6993,75.13,4.05,74.62,88.55,134.8,1144590.35,1028541.41,116048.94
+2025,Jun,6,2025-06-01,Southwest Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A321,Economy,Standard,57,10203,8434,82.66,3.96,74.12,91.72,121.8,1081912.95,941849.87,140063.08
+2025,Jun,6,2025-06-01,Southwest Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A321,First,Standard,59,10325,8229,79.7,4.3,73.86,88.8,361.0,2796702.7,2467679.64,329023.06
+2025,Jun,6,2025-06-01,Southwest Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737 MAX,First,Flexible,53,9275,7626,82.22,4.07,74.67,92.05,131.2,1051985.62,923790.53,128195.09
+2025,Jun,6,2025-06-01,United Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737,Business,Premium,46,8832,6927,78.43,3.92,85.75,73.5,122.8,933561.4,852448.02,81113.38
+2025,Jun,6,2025-06-01,United Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A321,Economy,Standard,44,8272,6743,81.52,4.21,90.51,75.95,143.2,1118709.69,982923.73,135785.95
+2025,Jun,6,2025-06-01,United Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737 MAX,Economy,Flexible,44,8272,5930,71.69,4.3,85.04,76.32,127.3,797482.23,731715.7,65766.53
+2025,Jun,6,2025-06-01,United Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737 MAX,First,Flexible,46,8464,6570,77.62,3.99,94.51,74.29,366.5,2162131.79,1880904.93,281226.86
+2025,Jun,6,2025-06-01,United Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A320,First,Basic,39,7176,5655,78.8,4.15,87.9,80.04,119.6,840043.03,754311.45,85731.57
+2025,Jul,7,2025-07-01,Alaska Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,First,Standard,40,6960,5627,80.85,4.07,74.11,93.6,121.0,756614.92,665275.24,91339.68
+2025,Jul,7,2025-07-01,Alaska Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,Business,Flexible,39,6630,5119,77.21,4.32,69.7,92.65,144.2,816164.88,731121.53,85043.35
+2025,Jul,7,2025-07-01,Alaska Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,Business,Basic,40,6800,5579,82.04,4.18,75.62,92.13,122.6,774905.51,683937.34,90968.17
+2025,Jul,7,2025-07-01,Alaska Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,Economy,Basic,43,7138,5751,80.57,4.36,73.44,90.29,360.0,1922678.7,1705375.13,217303.57
+2025,Jul,7,2025-07-01,Alaska Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,Economy,Premium,35,5810,4709,81.05,4.34,70.74,89.95,126.7,670911.04,587285.66,83625.38
+2025,Jul,7,2025-07-01,American Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,First,Standard,50,9300,7304,78.54,4.18,87.57,74.85,113.7,935882.99,832262.21,103620.78
+2025,Jul,7,2025-07-01,American Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,Business,Flexible,51,9282,7751,83.51,3.92,86.24,79.0,146.1,1201912.23,1047599.75,154312.48
+2025,Jul,7,2025-07-01,American Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,Business,Basic,54,9828,7153,72.78,3.95,81.18,77.63,124.2,966694.08,873660.28,93033.81
+2025,Jul,7,2025-07-01,American Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,Economy,Basic,56,9968,7734,77.59,4.03,88.57,79.45,369.3,2812876.69,2528013.82,284862.87
+2025,Jul,7,2025-07-01,American Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,Economy,Premium,47,8366,6510,77.81,4.17,84.49,75.89,126.6,885779.08,799680.88,86098.2
+2025,Jul,7,2025-07-01,Delta Air Lines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A321,First,Premium,44,8316,7058,84.87,4.32,79.45,81.82,118.8,1060938.27,902335.63,158602.64
+2025,Jul,7,2025-07-01,Delta Air Lines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737 MAX,Business,Standard,48,8880,7235,81.48,4.35,80.33,80.85,144.0,1238056.21,1104526.92,133529.3
+2025,Jul,7,2025-07-01,Delta Air Lines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A320,Business,Flexible,49,9065,7561,83.41,4.31,79.77,79.36,124.4,1110304.9,933863.68,176441.22
+2025,Jul,7,2025-07-01,Delta Air Lines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A320,Economy,Flexible,53,9593,7825,81.57,4.07,82.42,79.37,366.8,2874860.12,2480901.85,393958.27
+2025,Jul,7,2025-07-01,Delta Air Lines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737,Economy,Basic,47,8507,6572,77.25,4.44,77.76,82.8,121.8,1016375.93,894116.61,122259.33
+2025,Jul,7,2025-07-01,Southwest Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A320,First,Flexible,58,10614,8546,80.52,4.04,74.6,88.89,122.9,1095883.31,965923.56,129959.75
+2025,Jul,7,2025-07-01,Southwest Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737,Business,Basic,60,10740,8376,77.99,4.17,72.19,81.94,146.9,1300254.57,1141041.79,159212.78
+2025,Jul,7,2025-07-01,Southwest Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A321,Business,Premium,53,9487,7525,79.32,4.17,73.21,89.06,106.0,1025268.31,940446.86,84821.45
+2025,Jul,7,2025-07-01,Southwest Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A321,Economy,Premium,60,10500,7976,75.96,4.09,76.52,92.37,365.5,2844598.99,2535287.39,309311.6
+2025,Jul,7,2025-07-01,Southwest Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737 MAX,Economy,Standard,54,9450,7404,78.35,4.18,76.29,86.57,126.5,1008763.49,884914.77,123848.72
+2025,Jul,7,2025-07-01,United Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737,First,Basic,50,9600,7050,73.44,3.9,89.73,73.5,114.4,906359.14,833347.92,73011.22
+2025,Jul,7,2025-07-01,United Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A321,Business,Premium,45,8460,6620,78.25,4.04,87.76,78.4,141.0,985893.05,891598.78,94294.27
+2025,Jul,7,2025-07-01,United Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737 MAX,Business,Standard,43,8084,5925,73.29,4.22,87.21,74.44,126.4,818740.68,762071.1,56669.58
+2025,Jul,7,2025-07-01,United Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737 MAX,Economy,Standard,51,9384,6737,71.79,4.0,87.73,71.36,360.8,2387882.09,2111365.61,276516.48
+2025,Jul,7,2025-07-01,United Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A320,Economy,Flexible,45,8280,6492,78.41,4.14,89.84,74.0,115.5,883756.92,795761.81,87995.11
+2025,Aug,8,2025-08-01,Alaska Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,Economy,Premium,39,6786,5578,82.2,4.13,66.91,92.22,122.9,793845.04,713925.5,79919.54
+2025,Aug,8,2025-08-01,Alaska Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,First,Standard,37,6290,4792,76.18,4.33,67.8,91.13,143.0,715126.83,637932.36,77194.47
+2025,Aug,8,2025-08-01,Alaska Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,First,Flexible,40,6800,5229,76.9,4.28,68.81,87.78,126.6,711061.98,610179.29,100882.69
+2025,Aug,8,2025-08-01,Alaska Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,Business,Flexible,43,7138,5591,78.33,4.06,73.2,90.53,364.6,1932846.24,1654852.42,277993.81
+2025,Aug,8,2025-08-01,Alaska Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,Business,Basic,36,5976,4541,75.99,4.25,70.06,86.66,115.5,674474.82,609629.93,64844.89
+2025,Aug,8,2025-08-01,American Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,Economy,Premium,46,8556,7023,82.08,4.29,86.49,83.4,106.7,910998.67,785110.6,125888.07
+2025,Aug,8,2025-08-01,American Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,First,Standard,46,8372,6776,80.94,4.28,86.34,80.76,141.9,1099702.79,1008321.21,91381.58
+2025,Aug,8,2025-08-01,American Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,First,Flexible,53,9646,7930,82.21,4.17,85.64,80.83,117.2,1136191.93,1050937.17,85254.75
+2025,Aug,8,2025-08-01,American Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,Business,Flexible,52,9256,6802,73.49,4.25,86.84,75.13,371.0,2432567.18,2216476.75,216090.43
+2025,Aug,8,2025-08-01,American Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,Business,Basic,48,8544,6897,80.72,4.24,88.27,76.92,120.2,938358.24,816857.73,121500.51
+2025,Aug,8,2025-08-01,Delta Air Lines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A321,Economy,Basic,49,9261,7186,77.59,4.45,84.4,85.47,111.6,1075706.0,941809.19,133896.81
+2025,Aug,8,2025-08-01,Delta Air Lines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737 MAX,First,Premium,52,9620,7640,79.42,4.29,79.64,85.56,158.4,1277671.95,1096969.34,180702.61
+2025,Aug,8,2025-08-01,Delta Air Lines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A320,First,Standard,48,8880,7078,79.71,4.23,80.85,83.59,127.6,1078763.62,964357.39,114406.23
+2025,Aug,8,2025-08-01,Delta Air Lines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A320,Business,Standard,44,7964,6145,77.16,4.23,77.88,83.75,354.8,2304694.75,1989367.87,315326.88
+2025,Aug,8,2025-08-01,Delta Air Lines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737,Business,Flexible,48,8688,7107,81.8,4.32,76.76,85.11,129.9,1135792.23,984906.42,150885.81
+2025,Aug,8,2025-08-01,Southwest Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A320,Economy,Standard,55,10065,8560,85.05,4.22,71.89,91.24,117.9,1153885.46,1011408.9,142476.55
+2025,Aug,8,2025-08-01,Southwest Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737,First,Flexible,54,9666,7852,81.23,4.2,73.6,87.4,146.9,1320880.13,1186870.56,134009.57
+2025,Aug,8,2025-08-01,Southwest Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A321,First,Basic,57,10203,8342,81.76,4.35,74.7,91.98,132.0,1092648.29,978377.52,114270.77
+2025,Aug,8,2025-08-01,Southwest Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A321,Business,Basic,56,9800,7815,79.74,4.37,72.04,84.04,359.6,2879767.89,2582478.48,297289.42
+2025,Aug,8,2025-08-01,Southwest Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737 MAX,Business,Premium,55,9625,7802,81.06,4.53,69.75,87.29,135.2,1136722.59,1009791.87,126930.72
+2025,Aug,8,2025-08-01,United Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737,Economy,Flexible,48,9216,7855,85.23,4.09,88.02,73.64,125.8,1060136.85,957677.38,102459.48
+2025,Aug,8,2025-08-01,United Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A321,First,Basic,42,7896,6167,78.1,4.1,86.54,76.24,141.6,1023102.77,914504.88,108597.89
+2025,Aug,8,2025-08-01,United Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737 MAX,First,Premium,45,8460,6638,78.46,4.17,90.77,80.09,121.1,908671.04,806544.6,102126.43
+2025,Aug,8,2025-08-01,United Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737 MAX,Business,Premium,51,9384,7230,77.05,3.98,89.84,71.97,375.5,2662332.8,2384271.67,278061.13
+2025,Aug,8,2025-08-01,United Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A320,Business,Standard,45,8280,6276,75.8,3.83,92.48,72.96,130.7,902136.98,813219.83,88917.15
+2025,Sep,9,2025-09-01,Alaska Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,Business,Basic,35,6090,4809,78.97,4.19,74.94,86.65,110.2,608622.2,540685.61,67936.59
+2025,Sep,9,2025-09-01,Alaska Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,Economy,Premium,32,5440,4463,82.04,4.23,71.82,90.23,141.8,737797.0,656972.89,80824.11
+2025,Sep,9,2025-09-01,Alaska Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,Economy,Standard,34,5780,4650,80.45,4.08,70.82,93.53,125.1,617906.68,541338.9,76567.78
+2025,Sep,9,2025-09-01,Alaska Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,First,Standard,35,5810,4405,75.82,4.13,76.25,82.95,384.7,1563270.86,1334265.42,229005.44
+2025,Sep,9,2025-09-01,Alaska Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,First,Flexible,29,4814,3930,81.64,4.14,73.47,85.45,131.1,576585.73,511882.13,64703.61
+2025,Sep,9,2025-09-01,American Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,Business,Basic,49,9114,6893,75.63,4.17,87.37,75.67,115.6,923294.6,847869.71,75424.89
+2025,Sep,9,2025-09-01,American Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,Economy,Premium,41,7462,6000,80.41,3.99,87.57,81.69,134.9,968568.41,859468.13,109100.27
+2025,Sep,9,2025-09-01,American Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,Economy,Standard,40,7280,5664,77.8,3.94,87.14,79.54,112.6,732638.34,645855.41,86782.93
+2025,Sep,9,2025-09-01,American Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,First,Standard,48,8544,6974,81.62,4.17,85.81,77.45,373.5,2536366.54,2116087.23,420279.32
+2025,Sep,9,2025-09-01,American Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,First,Flexible,43,7654,6374,83.28,4.24,85.38,78.3,117.8,858648.49,779036.46,79612.03
+2025,Sep,9,2025-09-01,Delta Air Lines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A321,Business,Flexible,44,8316,6597,79.33,4.21,77.95,84.04,109.2,918864.27,764402.88,154461.39
+2025,Sep,9,2025-09-01,Delta Air Lines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737 MAX,Economy,Basic,41,7585,5811,76.61,4.14,76.2,85.69,141.2,965093.1,815636.61,149456.5
+2025,Sep,9,2025-09-01,Delta Air Lines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A320,Economy,Premium,42,7770,6122,78.79,4.42,77.41,83.84,114.3,866058.85,759223.88,106834.96
+2025,Sep,9,2025-09-01,Delta Air Lines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A320,First,Premium,44,7964,6234,78.28,4.16,80.38,84.38,358.7,2269404.93,1924650.72,344754.21
+2025,Sep,9,2025-09-01,Delta Air Lines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737,First,Standard,40,7240,6012,83.04,4.59,78.93,82.02,135.0,915634.9,809153.29,106481.61
+2025,Sep,9,2025-09-01,Southwest Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A320,Business,Premium,48,8784,7212,82.1,4.36,73.4,83.08,111.7,966348.42,860987.96,105360.46
+2025,Sep,9,2025-09-01,Southwest Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737,Economy,Standard,50,8950,6598,73.72,4.2,70.85,90.62,140.4,1059546.62,949938.17,109608.45
+2025,Sep,9,2025-09-01,Southwest Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A321,Economy,Flexible,52,9308,7052,75.76,4.35,73.12,90.31,121.0,1002592.66,917119.18,85473.49
+2025,Sep,9,2025-09-01,Southwest Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A321,First,Flexible,58,10150,7786,76.71,4.2,77.28,83.11,350.5,2805017.17,2415125.75,389891.43
+2025,Sep,9,2025-09-01,Southwest Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737 MAX,First,Basic,47,8225,6699,81.45,4.39,76.63,94.28,130.1,930601.04,836963.0,93638.04
+2025,Sep,9,2025-09-01,United Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737,Business,Standard,42,8064,6178,76.61,4.06,88.86,76.6,116.3,799282.46,713764.46,85518.0
+2025,Sep,9,2025-09-01,United Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A321,Economy,Flexible,42,7896,5367,67.97,4.29,87.53,79.54,133.4,817154.83,733005.66,84149.17
+2025,Sep,9,2025-09-01,United Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737 MAX,Economy,Basic,41,7708,5817,75.47,4.1,86.18,82.48,120.1,738197.01,662705.07,75491.94
+2025,Sep,9,2025-09-01,United Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737 MAX,First,Basic,46,8464,6799,80.33,4.19,88.05,78.31,364.2,2374251.13,2124422.49,249828.64
+2025,Sep,9,2025-09-01,United Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A320,First,Premium,39,7176,5580,77.76,4.16,87.09,77.16,127.1,832509.75,758523.12,73986.63
+2025,Oct,10,2025-10-01,Alaska Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,First,Flexible,33,5742,4815,83.86,4.22,70.13,91.33,119.8,610209.23,533366.02,76843.21
+2025,Oct,10,2025-10-01,Alaska Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,Business,Basic,35,5950,4584,77.04,4.11,73.44,89.75,147.9,762733.03,676503.75,86229.28
+2025,Oct,10,2025-10-01,Alaska Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,Business,Premium,34,5780,4665,80.71,4.09,72.09,95.4,131.9,658834.17,576006.29,82827.88
+2025,Oct,10,2025-10-01,Alaska Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,Economy,Premium,35,5810,4616,79.45,4.41,75.79,88.75,361.8,1624127.11,1391772.67,232354.44
+2025,Oct,10,2025-10-01,Alaska Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,Economy,Standard,31,5146,3739,72.66,4.21,72.2,90.79,114.1,543239.91,455940.74,87299.17
+2025,Oct,10,2025-10-01,American Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,First,Flexible,44,8184,5812,71.02,3.93,89.06,82.42,115.1,792031.44,715506.92,76524.52
+2025,Oct,10,2025-10-01,American Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,Business,Basic,45,8190,6139,74.96,4.13,82.82,75.9,146.8,988681.14,889133.51,99547.63
+2025,Oct,10,2025-10-01,American Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,Business,Premium,43,7826,6667,85.19,4.09,84.69,77.02,113.4,851536.24,770693.49,80842.76
+2025,Oct,10,2025-10-01,American Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,Economy,Premium,45,8010,6136,76.6,4.1,84.11,79.49,369.1,2086105.89,1866351.31,219754.58
+2025,Oct,10,2025-10-01,American Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,Economy,Standard,42,7476,6164,82.45,4.23,86.82,78.62,114.7,928648.24,845250.49,83397.75
+2025,Oct,10,2025-10-01,Delta Air Lines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A321,First,Standard,44,8316,6350,76.36,4.34,83.23,88.16,109.0,959928.34,824400.54,135527.8
+2025,Oct,10,2025-10-01,Delta Air Lines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737 MAX,Business,Flexible,39,7215,5248,72.74,4.23,77.36,82.77,140.6,879938.61,784680.51,95258.1
+2025,Oct,10,2025-10-01,Delta Air Lines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A320,Business,Basic,42,7770,6160,79.28,4.21,79.38,77.34,124.3,882938.42,749225.13,133713.29
+2025,Oct,10,2025-10-01,Delta Air Lines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A320,Economy,Basic,47,8507,6420,75.47,4.59,77.33,78.26,364.0,2314196.23,2004998.58,309197.65
+2025,Oct,10,2025-10-01,Delta Air Lines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737,Economy,Premium,42,7602,5850,76.95,4.17,77.52,80.2,111.3,921035.68,819475.95,101559.73
+2025,Oct,10,2025-10-01,Southwest Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A320,First,Basic,52,9516,7604,79.91,4.07,72.42,88.22,111.4,1052455.04,966715.87,85739.17
+2025,Oct,10,2025-10-01,Southwest Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737,Business,Premium,46,8234,6300,76.51,4.1,75.23,87.87,147.8,947970.52,790666.87,157303.65
+2025,Oct,10,2025-10-01,Southwest Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A321,Business,Standard,47,8413,6022,71.58,4.31,77.16,91.78,112.2,777367.3,664900.59,112466.71
+2025,Oct,10,2025-10-01,Southwest Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A321,Economy,Standard,50,8750,6880,78.63,4.07,80.1,86.47,363.7,2436673.61,2179319.15,257354.47
+2025,Oct,10,2025-10-01,Southwest Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737 MAX,Economy,Flexible,46,8050,6207,77.11,3.86,74.67,89.79,135.2,893292.7,778057.42,115235.28
+2025,Oct,10,2025-10-01,United Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737,First,Premium,38,7296,5984,82.02,4.02,87.06,78.7,121.2,779033.5,712515.7,66517.8
+2025,Oct,10,2025-10-01,United Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A321,Business,Standard,38,7144,5841,81.76,4.03,89.04,73.47,140.5,939098.14,813201.4,125896.75
+2025,Oct,10,2025-10-01,United Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737 MAX,Business,Flexible,39,7332,5513,75.19,4.21,85.51,72.46,123.9,713425.44,628641.49,84783.96
+2025,Oct,10,2025-10-01,United Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737 MAX,Economy,Flexible,48,8832,6775,76.71,4.07,86.96,72.77,367.1,2379997.32,2098377.38,281619.94
+2025,Oct,10,2025-10-01,United Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A320,Economy,Basic,38,6992,5163,73.84,3.99,85.45,80.3,125.2,773411.73,695243.82,78167.91
+2025,Nov,11,2025-11-01,Alaska Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,Economy,Standard,30,5220,3945,75.57,4.16,70.96,95.29,119.9,534351.16,464424.51,69926.65
+2025,Nov,11,2025-11-01,Alaska Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,First,Flexible,33,5610,4333,77.24,4.26,71.61,92.01,136.6,685637.27,580571.57,105065.69
+2025,Nov,11,2025-11-01,Alaska Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,First,Basic,33,5610,4257,75.88,3.93,74.08,90.01,113.1,558677.89,485056.25,73621.64
+2025,Nov,11,2025-11-01,Alaska Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,Business,Basic,35,5810,4555,78.4,4.21,72.37,92.73,369.4,1640364.66,1447423.8,192940.86
+2025,Nov,11,2025-11-01,Alaska Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,Business,Premium,33,5478,4278,78.09,4.1,68.81,90.79,131.3,637488.38,561943.49,75544.89
+2025,Nov,11,2025-11-01,American Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,Economy,Standard,45,8370,6509,77.77,3.99,86.68,79.05,111.8,819348.66,723772.52,95576.14
+2025,Nov,11,2025-11-01,American Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,First,Flexible,41,7462,6179,82.81,4.09,91.82,80.09,134.7,950775.41,850225.54,100549.86
+2025,Nov,11,2025-11-01,American Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,First,Basic,41,7462,5529,74.1,4.03,83.03,84.34,119.4,701421.06,621274.87,80146.2
+2025,Nov,11,2025-11-01,American Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,Business,Basic,48,8544,6486,75.91,4.0,86.13,79.11,365.1,2368527.65,2061344.96,307182.68
+2025,Nov,11,2025-11-01,American Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,Business,Premium,40,7120,5537,77.77,4.13,84.03,78.43,128.4,809550.24,730841.68,78708.55
+2025,Nov,11,2025-11-01,Delta Air Lines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A321,Economy,Premium,37,6993,5122,73.24,4.18,79.72,85.0,110.9,695237.54,621416.22,73821.32
+2025,Nov,11,2025-11-01,Delta Air Lines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737 MAX,First,Standard,38,7030,5635,80.16,4.52,82.32,82.41,132.9,903626.84,784336.72,119290.11
+2025,Nov,11,2025-11-01,Delta Air Lines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A320,First,Flexible,37,6845,4793,70.02,4.31,78.56,80.38,124.1,654468.35,554862.61,99605.74
+2025,Nov,11,2025-11-01,Delta Air Lines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A320,Business,Flexible,43,7783,6007,77.18,4.42,81.79,82.37,359.9,2171281.41,1897119.38,274162.03
+2025,Nov,11,2025-11-01,Delta Air Lines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737,Business,Basic,40,7240,5573,76.98,4.27,81.22,79.99,127.5,911978.23,772438.4,139539.83
+2025,Nov,11,2025-11-01,Southwest Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A320,Economy,Flexible,50,9150,7599,83.05,4.32,72.71,90.66,115.8,1036646.87,907373.04,129273.83
+2025,Nov,11,2025-11-01,Southwest Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737,First,Basic,46,8234,6600,80.16,4.2,73.03,86.73,141.3,1039557.25,940585.3,98971.95
+2025,Nov,11,2025-11-01,Southwest Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A321,First,Premium,43,7697,5925,76.98,4.13,75.38,93.37,128.9,782809.27,692559.9,90249.37
+2025,Nov,11,2025-11-01,Southwest Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A321,Business,Premium,55,9625,7888,81.95,4.32,76.53,89.7,358.9,2771005.84,2388368.07,382637.77
+2025,Nov,11,2025-11-01,Southwest Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737 MAX,Business,Standard,42,7350,5763,78.41,4.08,70.83,87.52,124.6,790133.21,700029.18,90104.02
+2025,Nov,11,2025-11-01,United Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737,Economy,Basic,38,7296,5989,82.09,3.97,88.28,73.94,131.0,812074.68,724826.57,87248.11
+2025,Nov,11,2025-11-01,United Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A321,First,Premium,38,7144,5815,81.4,4.2,90.45,78.13,132.7,908237.37,831844.9,76392.47
+2025,Nov,11,2025-11-01,United Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737 MAX,First,Standard,40,7520,6034,80.24,4.18,86.0,72.18,129.7,783004.56,702307.14,80697.41
+2025,Nov,11,2025-11-01,United Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737 MAX,Business,Standard,45,8280,6562,79.25,4.05,89.49,76.2,355.6,2178118.15,1921886.88,256231.27
+2025,Nov,11,2025-11-01,United Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A320,Business,Flexible,36,6624,5338,80.59,4.23,88.96,76.39,115.7,757544.68,688373.9,69170.77
+2025,Dec,12,2025-12-01,Alaska Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,Business,Premium,38,6612,4904,74.17,4.41,69.09,94.0,120.5,639767.86,562523.46,77244.4
+2025,Dec,12,2025-12-01,Alaska Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,Economy,Standard,34,5780,4655,80.54,4.12,72.26,91.42,133.3,699548.16,598776.34,100771.82
+2025,Dec,12,2025-12-01,Alaska Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,Economy,Flexible,40,6800,5198,76.44,4.31,74.11,97.25,119.6,681953.49,604562.52,77390.97
+2025,Dec,12,2025-12-01,Alaska Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,First,Flexible,39,6474,5356,82.73,4.16,71.26,87.31,359.0,1763720.88,1516060.76,247660.11
+2025,Dec,12,2025-12-01,Alaska Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,First,Basic,29,4814,3858,80.14,4.05,70.52,88.28,122.3,524007.14,454319.51,69687.63
+2025,Dec,12,2025-12-01,American Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737 MAX,Business,Premium,51,9486,6837,72.07,4.27,84.31,84.78,120.8,903280.83,807282.4,95998.43
+2025,Dec,12,2025-12-01,American Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A320,Economy,Standard,48,8736,6839,78.29,4.21,84.84,80.55,148.0,1057395.35,952880.86,104514.49
+2025,Dec,12,2025-12-01,American Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737,Economy,Flexible,53,9646,7880,81.69,4.04,84.05,80.18,115.3,1060892.89,972950.15,87942.75
+2025,Dec,12,2025-12-01,American Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737,First,Flexible,54,9612,7462,77.63,4.2,86.66,75.26,371.7,2744290.64,2470561.78,273728.86
+2025,Dec,12,2025-12-01,American Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A321,First,Basic,52,9256,7675,82.92,4.36,85.49,81.29,114.7,1059143.48,932986.66,126156.82
+2025,Dec,12,2025-12-01,Delta Air Lines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A321,Business,Basic,50,9450,6934,73.38,4.16,82.61,80.8,120.0,991798.33,892186.4,99611.93
+2025,Dec,12,2025-12-01,Delta Air Lines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737 MAX,Economy,Premium,47,8695,6638,76.34,4.29,78.12,85.24,139.9,1079793.89,934247.76,145546.13
+2025,Dec,12,2025-12-01,Delta Air Lines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A320,Economy,Standard,51,9435,7353,77.93,4.13,79.42,85.34,110.6,1030364.96,863566.94,166798.02
+2025,Dec,12,2025-12-01,Delta Air Lines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A320,First,Standard,50,9050,7296,80.62,4.42,76.37,82.44,360.9,2855409.06,2429790.05,425619.01
+2025,Dec,12,2025-12-01,Delta Air Lines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737,First,Flexible,49,8869,6494,73.22,4.27,78.59,81.56,128.8,979837.31,861484.4,118352.91
+2025,Dec,12,2025-12-01,Southwest Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Airbus A320,Business,Standard,53,9699,8040,82.9,4.04,72.78,91.02,112.4,1098026.4,953091.79,144934.61
+2025,Dec,12,2025-12-01,Southwest Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Boeing 737,Economy,Flexible,53,9487,7319,77.15,4.43,77.73,86.11,135.7,1160932.38,1022400.8,138531.58
+2025,Dec,12,2025-12-01,Southwest Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Airbus A321,Economy,Basic,53,9487,7836,82.6,4.03,70.08,93.26,132.4,1007935.55,897382.89,110552.66
+2025,Dec,12,2025-12-01,Southwest Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Airbus A321,First,Basic,57,9975,8183,82.04,4.27,69.13,89.76,359.8,2850746.26,2559824.09,290922.18
+2025,Dec,12,2025-12-01,Southwest Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Boeing 737 MAX,First,Premium,46,8050,6464,80.3,4.02,71.76,87.35,123.4,870328.86,767522.45,102806.4
+2025,Dec,12,2025-12-01,United Airlines,Atlanta - Miami,Atlanta,Miami,Regional,Boeing 737,Business,Flexible,44,8448,6545,77.47,4.1,90.36,81.32,105.2,865248.1,776283.7,88964.4
+2025,Dec,12,2025-12-01,United Airlines,Chicago - Dallas,Chicago,Dallas,Domestic,Airbus A321,Economy,Basic,45,8460,6957,82.23,4.02,88.59,80.52,144.6,1088069.33,974474.99,113594.34
+2025,Dec,12,2025-12-01,United Airlines,Denver - Phoenix,Denver,Phoenix,Regional,Boeing 737 MAX,Economy,Premium,43,8084,6545,80.96,4.21,86.38,76.56,129.3,911260.36,792443.96,118816.4
+2025,Dec,12,2025-12-01,United Airlines,New York - Los Angeles,New York,Los Angeles,Domestic,Boeing 737 MAX,First,Premium,48,8832,7240,81.97,4.17,85.13,71.66,351.8,2618066.3,2267163.55,350902.75
+2025,Dec,12,2025-12-01,United Airlines,Seattle - San Francisco,Seattle,San Francisco,Regional,Airbus A320,First,Standard,41,7544,6072,80.49,4.06,83.77,74.42,104.6,828617.75,743039.06,85578.69
